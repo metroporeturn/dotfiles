@@ -123,12 +123,6 @@ function y() {
 eval "$(zoxide init zsh)"
 eval "$(mise activate zsh)"
 
-# Added by Antigravity CLI installer
-export PATH="/home/resu/.local/bin:$PATH"
-export EDITOR=nvim
-
-# pnpm
-export PNPM_HOME='/home/resu/.local/share/pnpm'
 case ":$PATH:" in
   *":$PNPM_HOME/bin:"*) ;;
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
